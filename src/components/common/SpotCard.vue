@@ -16,11 +16,11 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 import type { Spot } from '../../models/spot';
-import { SPOT_CATEGORY_MAP_STYLE } from '../../constants/spot';
+import { SPOT_CATEGORY_TAG_TYPE } from '../../constants/spot';
 import { formatCurrency, spotCategoryText } from '../../utils/formatters';
 const props = defineProps<{ spot: Spot }>();
 defineEmits<{ add: [id: string]; favorite: [id: string] }>();
-const tagType = computed(() => SPOT_CATEGORY_MAP_STYLE[props.spot.category] === 'red' ? 'danger' : 'success');
+const tagType = computed(() => SPOT_CATEGORY_TAG_TYPE[props.spot.category]);
 </script>
 <style scoped>
 .spot-card { display: grid; grid-template-columns: 120px 1fr; gap: 14px; background: #fff; border: 1px solid #dbe7cf; border-radius: 8px; padding: 12px; }

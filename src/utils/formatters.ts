@@ -7,6 +7,7 @@ export const spotCategoryText: Record<SpotCategory, string> = {
   [SpotCategory.CULTURE]: '人文历史',
   [SpotCategory.FOOD]: '美食购物',
   [SpotCategory.ENTERTAINMENT]: '娱乐休闲',
+  [SpotCategory.ACCOMMODATION]: '特色住宿',
 };
 export const tripStatusText: Record<TripStatus, string> = {
   [TripStatus.PLANNING]: '规划中',
